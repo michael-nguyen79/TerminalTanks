@@ -1,0 +1,13 @@
+{
+  "site": {
+    "revision": "93f06d9d9335d973454b9191f8b554c28e0f882b",
+    "url": "https://codeload.github.com/ethanlabs101/terminaltanks-site/tar.gz/93f06d9d9335d973454b9191f8b554c28e0f882b",
+    "sha256": "c730a9768ece616a98e0615af39b1d61f998aea58dd31004d2c80e84c306a8b5"
+  },
+  "runtime": {
+    "version": "0.26.4",
+    "url": "https://github.com/pyodide/pyodide/releases/download/0.26.4/pyodide-core-0.26.4.tar.bz2",
+    "sha256": "70dba93432f3653155998cc9001f9c200182343c2f95165a2f9e9e4673fa35e8"
+  },
+  "shellSha256": "2a9c91c8c9b3397729833aba67c2f79e75f80343872578e0433334c46e2d21c5"
+}

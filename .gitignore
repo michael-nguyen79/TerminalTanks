@@ -2,3 +2,8 @@ __pycache__/
 *.py[cod]
 *.tmp
 *.wav
+dist/
+.cache/
+.platform/
+.release/
+test-results/
