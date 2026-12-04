@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "id": "terminal-tanks",
+  "outputDir": "dist",
+  "entrypoint": "index.html",
+  "saveSchemaVersion": 1
+}

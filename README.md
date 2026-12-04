@@ -171,6 +171,14 @@ They use the standard library only, run headless and only touch temporary save f
 
 </details>
 
+## Immutable browser releases
+
+The `.funnygames/` adapter packages this checkout's Python game with the pinned upstream browser shell, Pyodide 0.26.4, effects and full soundtrack. All gameplay assets are self-hosted; there is no runtime server or package download. Browser LAN play remains unavailable as in the original web port. Saves and profiles use the existing fixed IndexedDB mount, so changing release URLs on the same host keeps progress.
+
+Run `node --test .funnygames/*.test.mjs` and `python3 -m unittest discover -s tests`, then build with paired `GAME_RELEASE_ID` and `GAME_BASE_PATH=/releases/{GAME_RELEASE_ID}/` variables using `node .funnygames/build.mjs`. The first build downloads about 489 MB of SHA256-verified upstream archives into `.cache/funnygames/`; subsequent builds recheck and reuse the archives. `dist/` retains the game and upstream notices. Runtime notices and corresponding source links are available through the game's Site button.
+
+The R2 workflow freezes one build, tests it inside a portal iframe, then permits only a `main` push to upload it. Public browser verification has no production keys; the ready receipt is written last. PRs build and test without publishing.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
